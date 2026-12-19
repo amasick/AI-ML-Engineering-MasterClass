@@ -1,0 +1,13 @@
+{
+  "id": "chatcmpl-tb4521",
+  "object": "chat.completion",
+  "model": "a-small-model",
+  "choices": [
+    {
+      "index": 0,
+      "message": {"role": "assistant", "content": "Sorry! TB-4521 is 25 min late. ₹50 coupon added."},
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {"prompt_tokens": 182, "completion_tokens": 21, "total_tokens": 203}
+}

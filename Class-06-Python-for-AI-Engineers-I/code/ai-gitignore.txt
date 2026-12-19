@@ -1,0 +1,15 @@
+# secrets — never commit
+.env
+*.key
+# Python
+__pycache__/
+.venv/
+# notebooks
+.ipynb_checkpoints/
+# big files: download them with a script instead
+data/
+models/
+*.pt
+*.safetensors
+*.gguf
+chroma_db/
